@@ -1,0 +1,89 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Segoe UI", Arial, sans-serif;
+	color: rgb(31, 41, 55);
+	min-height: 100vh;
+	/* TODO: dodaj gradient liniowy jako tło strony */
+	background: #7404b5;
+	background: linear-gradient(180deg,rgba(116, 4, 181, 1) 0%, rgba(255, 0, 238, 1) 100%);
+}
+
+header {
+	padding: 24px 32px;
+	color: white;
+	background-color:rgba(0, 0, 0, 0.5);
+	text-shadow: -5px 5px black;
+	/* TODO: dodaj półprzezroczyste tło i cień tekstu dla nagłówka */
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	gap: 16px;
+	margin-top: 12px;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	margin-left: 16px;
+}
+
+#intro {
+	padding: 32px;
+	color: white;
+	text-align: center;
+}
+
+/* TODO: dodaj style siatki .ranking-grid z flex-wrap, gap i wyśrodkowaniem kart */
+.ranking-grid {
+	flex-wrap:nowrap;
+	justify-content: center;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+	gap: 1rem;
+}
+
+/* TODO: dodaj style pojedynczej karty .phone-card oraz obrazka i odznaki z oceną */
+
+.phone-card {
+	background-color: aliceblue;
+	text-align: center;
+	margin: 10px;
+	border-radius: 20px;
+	align-items: center;
+	padding: 10px;
+	min-width: 0;
+}
+
+.phone-card img {
+	width: 70%;
+	left: 15%;
+	max-width: 100%;
+	height: auto;
+}
+
+.phone-card h4 {
+	text-align: center;
+	background-color: rgb(0, 255, 0);
+	color: rgb(2, 23, 0);
+	border-radius: inherit;
+	position: relative;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	width: 40%;
+	margin: 10px;
+	left: 30%;
+}
+
+footer {
+	padding: 24px;
+	text-align: center;
+	color: white;
+	background: rgba(0, 0, 0, 0.4);
+}
